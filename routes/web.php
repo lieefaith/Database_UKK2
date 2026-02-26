@@ -51,8 +51,6 @@ Route::controller(ProductController::class)->group(function () {
 // About Pages
 Route::controller(AboutController::class)->group(function () {
     Route::get('/about/profil', 'profil')->name('about.profil');
-    Route::get('/about/visi-misi', 'visiMisi')->name('about.visi-misi');
-    Route::get('/about/sejarah', 'sejarah')->name('about.sejarah');
 });
 
 // ==================== PELANGGAN ROUTES ====================

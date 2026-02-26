@@ -5,19 +5,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="csrf-token" content="{{ csrf_token() }}">
-    <title>@yield('title', 'Apotek Sehat - Layanan Kesehatan Terpercaya')</title>
+    <title>@yield('title', 'ApoteKita - Layanan Kesehatan Terpercaya')</title>
 
     <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="{{ asset('favicon.ico') }}">
 
-    <!-- Fonts -->
+    <!-- Fonts: Inter only for cleaner look -->
     <link rel="preconnect" href="https://fonts.bunny.net">
-    <link href="https://fonts.bunny.net/css?family=inter:400,500,600,700|poppins:400,500,600,700" rel="stylesheet" />
+    <link href="https://fonts.bunny.net/css?family=inter:300,400,500,600" rel="stylesheet" />
 
     <style>
-        [x-cloak] {
-            display: none !important;
-        }
+        [x-cloak] { display: none !important; }
+        html { scroll-behavior: smooth; }
+        body { font-feature-settings: "cv02", "cv03", "cv04", "cv11"; }
     </style>
 
     <!-- Styles -->
@@ -29,11 +29,10 @@
     @stack('styles')
 </head>
 
-<body class="h-full bg-gray-50 font-sans antialiased">
+<body class="h-full bg-white text-stone-900 font-sans antialiased">
     @include('partials.loader')
     @yield('content')
 
     @stack('scripts')
 </body>
-
 </html>

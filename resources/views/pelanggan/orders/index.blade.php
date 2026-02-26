@@ -65,7 +65,7 @@
                             </td>
                             <td class="px-6 py-4 whitespace-nowrap text-sm font-medium">
                                 <a href="{{ route('pelanggan.orders.show', ['id' => $order->id, 'page' => request('page', 1)]) }}" 
-                                   class="text-blue-600 hover:text-blue-900 bg-blue-50 hover:bg-blue-100 px-3 py-1 rounded-md transition">
+                                   class="text-dark-600 hover:text-blue-900 bg-blue-50 hover:bg-blue-100 px-3 py-1 rounded-md transition">
                                    Detail & Lacak
                                 </a>
                             </td>
